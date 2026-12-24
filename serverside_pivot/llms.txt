@@ -1,0 +1,41 @@
+# ServerSide Pivot
+
+> Open-source (MIT) analytics engine and interactive pivot workspace for Streamlit, Dash, React and AG Grid. It groups, pivots, sorts and filters inside the database, sends only the visible cells to the browser and streams live changes. Current version: 0.4.8.
+
+The PyPI package is `serverside-pivot`. The npm package is `serverside_pivot`.
+
+## Pages
+
+- [Home](https://serversidepivot.github.io/): Put a live pivot table on any database, from thousands to billions of rows. Open source, for Streamlit, Dash, React and AG Grid.
+- [Databases](https://serversidepivot.github.io/databases/): Put a live pivot table on Snowflake, BigQuery, PostgreSQL, Oracle, DuckDB, Databricks or any other Ibis backend. One line of Python, and no data to move.
+- [Run anywhere](https://serversidepivot.github.io/run-anywhere/): Start with a pivot table that runs entirely in the browser. When your data grows, move it to your own server and keep the same component.
+- [Streamlit](https://serversidepivot.github.io/streamlit/): Add an interactive pivot table to Streamlit. Queries run in DuckDB or your warehouse, so scrolling, expanding and pivoting do not rerun your script.
+- [Dash](https://serversidepivot.github.io/dash/): A pivot table component for Plotly Dash. Group, pivot, chart and export millions of rows from DuckDB, Snowflake, BigQuery and other databases.
+- [React](https://serversidepivot.github.io/react/): A React pivot table that runs on DuckDB-WASM in the browser or on your server. Charts, formulas, drill-through and Excel export included.
+- [AG Grid backend](https://serversidepivot.github.io/ag-grid/): A ready-made Python backend for AG Grid's Server-Side Row Model: grouping, pivot mode, sorting, Set Filters and paging on FastAPI, over your database.
+- [AG Grid pilot](https://serversidepivot.github.io/ag-grid/pilot/): A fixed-price $1,500 pilot for teams on AG Grid Enterprise: three of your Server-Side Row Model requests, answered from one dataset and compared with SQL.
+- [Benchmarks](https://serversidepivot.github.io/benchmarks/): 63 server-side pivot scenarios at 200k, 1M and 10M rows, compared cell by cell with an AG Grid SSRM datasource. See the results, the method and the limits.
+- [Live analytics](https://serversidepivot.github.io/live-analytics/): Stream row changes into open pivot tables in Dash, Streamlit and React. Only changed cells are sent, compared live with a baseline such as the close.
+- [Enterprise](https://serversidepivot.github.io/enterprise/): Row-level security, limits per tenant, query cancellation, pooled connections and Redis workers for pivot tables inside your own application.
+- [Examples](https://serversidepivot.github.io/examples/): Example analytics applications to open in your browser or run from the repository: live trading risk, sales margins, cloud costs, HR and SaaS.
+- [Docs](https://serversidepivot.github.io/docs/): Install ServerSide Pivot, connect a database and look up the Python API for version 0.4.8, with guides for operations, security and AG Grid.
+- [DuckDB pivot table](https://serversidepivot.github.io/guides/duckdb-pivot-table/): Build an interactive pivot table over a DuckDB file with a million rows. Two short Python files, from an empty folder to a working Dash app.
+- [CSV pivot table](https://serversidepivot.github.io/csv-pivot-table/): Open a CSV, Excel or Parquet file and explore it as a pivot table with charts and Excel export. Free, no sign-up, and the file never leaves your browser.
+- [AG Grid alternative](https://serversidepivot.github.io/compare/ag-grid/): ServerSide Pivot, AG Grid Community and AG Grid Enterprise side by side: pivoting, server-side backend, charts, Excel export, editing and licence.
+- [Perspective alternative](https://serversidepivot.github.io/compare/perspective/): ServerSide Pivot and Perspective compared: query engine, databases, Dash and Streamlit support, charts, Excel export, access rules and licence.
+- [Coding agents](https://serversidepivot.github.io/ai/): Give Claude Code, Codex and other coding agents what they need to add a pivot table correctly: an integration skill, llms.txt and ready-made prompts.
+- [Plugin](https://serversidepivot.github.io/plugin/): A free plugin for Claude Code and Codex: turn a CSV, Excel or Parquet file into a checked pivot dashboard on your computer. Install, privacy and support.
+- [Support & Enterprise](https://serversidepivot.github.io/support/): Three ways to get help with ServerSide Pivot: the community, expert help at a price you know in advance, and enterprise projects built for your team.
+- [AI & Skills](https://serversidepivot.github.io/skills/): Skills for coding agents: develop pivot features in your own app, turn a file or a PostgreSQL view into a dashboard, and compare two exports.
+- [Services](https://serversidepivot.github.io/services/): The engine is free and MIT licensed. Get paid help from its maintainer: a 30-minute consultation, a fixed-price AG Grid pilot, or a feature built for you.
+
+## For coding agents
+
+- [Integration skill](https://serversidepivot.github.io/skill/SKILL.md): installation, working code for each host, and the mistakes to avoid
+- [Everything in one file](https://serversidepivot.github.io/llms-full.txt): the README, the AG Grid guide and the operations guide
+
+## Source
+
+- [Repository](https://github.com/Ramzy22/serverside_pivot)
+- [Benchmark report](https://github.com/Ramzy22/serverside_pivot/blob/master/docs/BENCHMARK.md)
+- [Changelog](https://github.com/Ramzy22/serverside_pivot/blob/master/CHANGELOG.md)
